@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+height:100px ;
+flex-direction: row;
+padding: 0px;
+gap: 75px;
+position: absolute;
+width: 1175px;
+left: 90px;
+background: #74C69D;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.logos{
+    width: fit-content;
+}
+
+.navbar img {
+    color: #FFFFFF;
+    width: 70px;
+    height: 48.31px;
+}
+
+.logo {
+    font-weight: 500;
+    font-style: italic;
+    font-size: 40px;
+    line-height: 125%;
+    letter-spacing: 0;
+    width: 99px;
+    height: 50px;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 24px;
+    font-size: 14px;
+}
+
+@media (min-width:768px) {
+.hero {
+    background: #78C8A0;
+    padding: 60px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.hero-text{  
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+width: 410px;
+height: 299px;
+flex: none;
+order: 0;
+flex-grow: 0;
+width: 45%;
+color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+}
+
+.partners {
+    text-align: center;
+    padding: 60px 80px;
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+}
+
+  .features {
+    padding: 60px 80px;
+}
+
+@media (min-width:768px) {
+  .feature {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+
+
+  .feature.reverse {
+    flex-direction: row-reverse;
+}
+
+.features button {
+    background: black;
+    color: white;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+.talents {
+    text-align: center;
+    padding: 60px 80px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.talents button {
+    background: black;
+    color: white;
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+}
+
+footer {
+    background: #78C8A0;
+    color: white;
+    text-align: right;
+    padding: 20px;
+}
+
+footer img {
+    display: flex;
+    justify-content: left;
+}
+
+}
+
+
+@media (max-width: 768px) {
+    .hero, .feature {
+        flex-direction: column;
+    }
+}
